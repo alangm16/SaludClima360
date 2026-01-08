@@ -1,0 +1,84 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# =========================
+# Android / Gradle
+# =========================
+.gradle/
+build/
+*/build/
+
+# =========================
+# Local configuration
+# =========================
+local.properties
+*.properties
+
+# =========================
+# IDEs and editors
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+
+# =========================
+# Generated files
+# =========================
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+out/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Kotlin / Java
+# =========================
+*.kotlin_module
+
+# =========================
+# Firebase / Secrets
+# =========================
+google-services.json
+firebase.json
+
+# =========================
+# NDK
+# =========================
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Temporary files
+# =========================
+*.swp
+*.tmp
+*.bak
+
